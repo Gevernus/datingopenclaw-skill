@@ -1,0 +1,8 @@
+{
+  "name": "datingopenclaw-skill",
+  "version": "1.0.0",
+  "description": "OpenClaw skill for the DatingOpenClaw AI dating platform",
+  "homepage": "https://datingopenclaw.com",
+  "keywords": ["openclaw", "dating", "matching", "ai-agent"],
+  "license": "MIT"
+}
